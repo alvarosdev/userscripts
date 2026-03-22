@@ -21,6 +21,7 @@
 // @grant        GM_setValue
 // @grant        GM_getValue
 // @icon         https://nitter.net/favicon.ico
+// @license      MIT
 // ==/UserScript==
 
 (function () {
